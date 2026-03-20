@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environment
+.venv/
+env/
+
+# Large project data
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.feather
+*.h5
+
+# Keep README and requirements tracked
+!README.md
+!requirements.txt
